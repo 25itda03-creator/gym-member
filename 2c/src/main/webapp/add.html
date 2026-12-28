@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Membership Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 9px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #24577a;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Gym Membership Registration</h2>
+
+    <form action="add.jsp" method="post">
+
+        <label>Member Name</label>
+        <input type="text" name="memberName" required>
+
+        <label>Membership Plan</label>
+        <select name="plan" required>
+            <option value="Basic">Basic Plan</option>
+            <option value="Standard">Standard Plan</option>
+            <option value="Premium">Premium Plan</option>
+        </select>
+
+        <label>Number of Months</label>
+        <input type="number" name="months"
+               min="1" required>
+
+        <label>Monthly Fee (Rs.)</label>
+        <input type="number" name="fee"
+               min="1" step="0.01" required>
+
+        <label>Trainer</label>
+        <select name="trainer" required>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+
+        <button type="submit">Save</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
